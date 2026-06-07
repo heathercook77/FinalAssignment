@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A responsive landscape photography gallery with accessible image descriptions." />
+  <title>Heather Landscape Photography | Gallery</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header" role="banner">
+    <a class="brand" href="index.html" aria-label="Heather Landscape Photography home"><span class="camera-icon" aria-hidden="true">📷</span><span>Heather</span></a>
+    <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false"><span class="sr-only">Toggle navigation menu</span>☰</button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <ul id="primary-navigation">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="cart-link" href="cart.html" aria-label="Shopping cart with selected photography gear">🛒 <span class="cart-count" aria-live="polite">0</span></a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main-content" class="page-shell">
+    <section class="page-hero" aria-labelledby="gallery-title">
+      <p class="eyebrow">Field inspiration</p>
+      <h1 id="gallery-title">Featured Landscape Work</h1>
+      <p>Gallery images are arranged as accessible cards with useful captions so visitors understand the location, mood, and equipment goal behind each scene.</p>
+    </section>
+    <section aria-labelledby="collection-title">
+      <h2 id="collection-title">Outdoor Collections</h2>
+      <div class="photo-grid">
+        <article class="photo-card"><img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=80" alt="Mountain valley with a lake and dramatic clouds" /><div><h3>Alpine Light</h3><p>Wide-angle composition for sunrise and high-contrast mountain scenes.</p></div></article>
+        <article class="photo-card"><img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?auto=format&fit=crop&w=900&q=80" alt="Calm forest lake surrounded by evergreen trees" /><div><h3>Quiet Water</h3><p>Tripod and filter practice for reflections, water texture, and depth.</p></div></article>
+        <article class="photo-card"><img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=900&q=80" alt="Desert canyon landscape under a vivid sky" /><div><h3>Desert Color</h3><p>Lens and exposure planning for bright highlights and warm shadows.</p></div></article>
+        <article class="photo-card"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="Sunlight entering a green forest trail" /><div><h3>Forest Path</h3><p>Composition ideas for leading lines, natural frames, and texture.</p></div></article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer" role="contentinfo"><p>&copy; 2026 Heather Landscape Photography.</p><p><a href="sources.html">Sources and citations</a></p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
